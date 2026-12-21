@@ -1,5 +1,7 @@
 # Three problems in kernel methods: proofs and finite-size measurements
 
+The paper: [kernel_open_problems_numerics.pdf](paper/kernel_open_problems_numerics.pdf)
+
 Yitzchak Shmalo, September 2026.
 
 Part I proves three statements about random kernel matrices (the setting and Target 3 in
