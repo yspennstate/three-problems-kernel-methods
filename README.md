@@ -1,5 +1,7 @@
 # Three problems in kernel methods: proofs and finite-size measurements
 
+Zenodo: [doi:10.5281/zenodo.24150851](https://doi.org/10.5281/zenodo.24150851) (all versions).
+
 The paper: [kernel_open_problems_numerics.pdf](paper/kernel_open_problems_numerics.pdf)
 
 Yitzchak Shmalo, September 2026.
